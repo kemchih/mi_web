@@ -1,0 +1,59 @@
+p {
+    color: #0bb340;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    color: rgb(70, 53, 56);
+    text-align: center;
+}
+
+body {
+    background-color: #eeeddd;
+}
+
+.tarjetas {
+    align-items: center;
+    padding: 20px;
+    display: flex;
+}
+
+.tarjeta {
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #bee4ea;
+
+}
+
+.celda {
+    padding: 10px;
+    margin: 5px;
+}
+
+.grilla {
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+img {
+    width: 250px;
+    height: 150px;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+
